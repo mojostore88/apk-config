@@ -1,0 +1,19 @@
+
+{
+  "default": {
+    "enabled": false
+  },
+  "apps": [
+    {
+      "package": "com.app.mlounge",
+      "enabled": false,
+      "mode": "redirect",
+      "channelLink": "https://t.me/mohittech88",
+      "buttonText": "Join Telegram Channel",
+      "dialogTitle": "Notice",
+      "dialogMessage": "Please join our Telegram channel for updates.",
+      "dialogCancelable": true,
+      "redirectDelay": 0
+    }
+  ]
+}

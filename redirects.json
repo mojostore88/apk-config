@@ -6,8 +6,8 @@
   "apps": [
     {
       "package": "com.app.mlounge",
-      "enabled": false,
-      "mode": "redirect",
+      "enabled": true,
+"mode": "dialog",
       "channelLink": "https://t.me/mohittech88",
       "buttonText": "Join Telegram Channel",
       "dialogTitle": "Notice",
